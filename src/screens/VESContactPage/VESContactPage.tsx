@@ -235,11 +235,11 @@ const ContactContent = () => {
                     <AnimatedSection delay={100}>
                         <div className="max-w-4xl mx-auto text-center mb-16">
                             <div className="inline-flex items-center gap-2 mb-4">
-                                <div className="w-4 h-0.5 bg-yellow-500"></div>
+                                <div className="w-4 h-0.5 bg-[#FEDD00]"></div>
                                 <div className="font-medium text-sm md:text-base tracking-wider uppercase">
                                     Get in touch
                                 </div>
-                                <div className="w-4 h-0.5 bg-yellow-500"></div>
+                                <div className="w-4 h-0.5 bg-[#FEDD00]"></div>
                             </div>
                             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-normal tracking-tight mb-6">
                                 We'd Love To Hear From You
@@ -257,7 +257,7 @@ const ContactContent = () => {
                         <AnimatedSection delay={150}>
                             <div className="bg-gray-50 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col justify-between">
                                 <div className="min-h-[140px] flex flex-col">
-                                    <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-yellow-400 flex items-center justify-center">
+                                    <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-[#FEDD00] flex items-center justify-center">
                                         <PhoneIcon className="w-8 h-8 text-gray-900" />
                                     </div>
                                     <h3 className="text-xl font-medium mb-3">
@@ -272,7 +272,7 @@ const ContactContent = () => {
                                 </div>
                                 <a
                                     href="tel:+919820974399"
-                                    className="text-lg font-medium hover:text-yellow-500 transition-colors duration-300"
+                                    className="text-lg font-medium hover:text-[#FEDD00] transition-colors duration-300"
                                 >
                                     +91 98209 74399
                                 </a>
@@ -283,7 +283,7 @@ const ContactContent = () => {
                         <AnimatedSection delay={200}>
                             <div className="bg-gray-50 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col justify-between">
                                 <div className="min-h-[140px] flex flex-col">
-                                    <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-yellow-400 flex items-center justify-center">
+                                    <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-[#FEDD00] flex items-center justify-center">
                                         <MailIcon className="w-8 h-8 text-gray-900" />
                                     </div>
                                     <h3 className="text-xl font-medium mb-3">
@@ -295,7 +295,7 @@ const ContactContent = () => {
                                 </div>
                                 <a
                                     href="mailto:vora@ves.co.in"
-                                    className="text-lg font-medium hover:text-yellow-500 transition-colors duration-300"
+                                    className="text-lg font-medium hover:text-[#FEDD00] transition-colors duration-300"
                                 >
                                     vora@ves.co.in
                                 </a>
@@ -306,7 +306,7 @@ const ContactContent = () => {
                         <AnimatedSection delay={250}>
                             <div className="bg-gray-50 rounded-xl p-8 text-center hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col justify-between">
                                 <div className="min-h-[140px] flex flex-col">
-                                    <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-yellow-400 flex items-center justify-center">
+                                    <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-[#FEDD00] flex items-center justify-center">
                                         <MapPinIcon className="w-8 h-8 text-gray-900" />
                                     </div>
                                     <h3 className="text-xl font-medium mb-3">
@@ -449,7 +449,7 @@ const ContactContent = () => {
                                     <div>
                                         <Button
                                             type="submit"
-                                            className="w-full sm:w-auto bg-yellow-500 hover:bg-yellow-600 text-gray-900 px-8 py-4 text-lg font-medium transition-colors duration-300 transform hover:scale-105"
+                                            className="w-full sm:w-auto bg-[#FEDD00] hover:bg-[#FEE74F] text-gray-900 px-8 py-4 text-lg font-medium transition-colors duration-300 transform hover:scale-105"
                                         >
                                             Send Message
                                         </Button>
@@ -465,7 +465,7 @@ const ContactContent = () => {
                                 </h3>
                                 <div className="space-y-4">
                                     <div className="flex items-start gap-4">
-                                        <ClockIcon className="w-6 h-6 text-yellow-500 mt-1 flex-shrink-0" />
+                                        <ClockIcon className="w-6 h-6 text-[#FEDD00] mt-1 flex-shrink-0" />
                                         <div>
                                             <h4 className="font-medium">
                                                 Monday - Friday
@@ -476,7 +476,7 @@ const ContactContent = () => {
                                         </div>
                                     </div>
                                     <div className="flex items-start gap-4">
-                                        <ClockIcon className="w-6 h-6 text-yellow-500 mt-1 flex-shrink-0" />
+                                        <ClockIcon className="w-6 h-6 text-[#FEDD00] mt-1 flex-shrink-0" />
                                         <div>
                                             <h4 className="font-medium">
                                                 Saturday
@@ -487,7 +487,7 @@ const ContactContent = () => {
                                         </div>
                                     </div>
                                     <div className="flex items-start gap-4">
-                                        <ClockIcon className="w-6 h-6 text-yellow-500 mt-1 flex-shrink-0" />
+                                        <ClockIcon className="w-6 h-6 text-[#FEDD00] mt-1 flex-shrink-0" />
                                         <div>
                                             <h4 className="font-medium">
                                                 Sunday

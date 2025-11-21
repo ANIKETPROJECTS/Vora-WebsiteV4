@@ -159,7 +159,7 @@ const ServicePageTemplate = ({
               <div className="flex gap-4">
                 <Button 
                   onClick={handleGetQuoteClick}
-                  className="bg-[#FEDD00] hover:bg-yellow-300 text-black px-6 py-3 rounded-lg transition-colors">
+                  className="bg-[#FEDD00] hover:bg-[#FEDD00] text-black px-6 py-3 rounded-lg transition-colors">
                   Get Free Quote
                 </Button>
                 <Button

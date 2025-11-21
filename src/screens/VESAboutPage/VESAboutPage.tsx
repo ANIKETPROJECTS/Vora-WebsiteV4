@@ -151,7 +151,7 @@ const MainAboutSection = ({ companyImagePath = "https://images.unsplash.com/phot
             <div className="grid lg:grid-cols-2 gap-8 sm:gap-12 lg:gap-16 items-center">
                 <div className="order-2 lg:order-1 transform transition-all duration-700 hover:translate-x-2">
                     <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 sm:mb-6 lg:mb-8 transition-all duration-500">
-                        We're A Legacy-Driven <span className="text-yellow-500 hover:text-yellow-600 transition-colors duration-300">Electrical Solutions</span> Company
+                        We're A Legacy-Driven <span className="text-[#FEDD00] hover:text-[#FEE74F] transition-colors duration-300">Electrical Solutions</span> Company
                     </h2>
                     <div className="space-y-4 sm:space-y-6 text-gray-700 text-sm sm:text-base lg:text-lg leading-relaxed">
                         <p className="transform transition-all duration-500 delay-100 hover:translate-x-1">
@@ -165,20 +165,20 @@ const MainAboutSection = ({ companyImagePath = "https://images.unsplash.com/phot
                     {/* Key Points */}
                     <div className="mt-8 sm:mt-12 space-y-3 sm:space-y-4">
                         <div className="flex items-center space-x-3 sm:space-x-4 transform transition-all duration-300 hover:translate-x-2 hover:scale-105">
-                            <div className="w-2 h-2 bg-yellow-500 rounded-full flex-shrink-0 animate-pulse"></div>
+                            <div className="w-2 h-2 bg-[#FEDD00] rounded-full flex-shrink-0 animate-pulse"></div>
                             <span className="text-gray-800 font-semibold text-sm sm:text-base">Trusted by leading brands since 1963</span>
                         </div>
                         <div className="flex items-center space-x-3 sm:space-x-4 transform transition-all duration-300 delay-100 hover:translate-x-2 hover:scale-105">
-                            <div className="w-2 h-2 bg-yellow-500 rounded-full flex-shrink-0 animate-pulse animation-delay-200"></div>
+                            <div className="w-2 h-2 bg-[#FEDD00] rounded-full flex-shrink-0 animate-pulse animation-delay-200"></div>
                             <span className="text-gray-800 font-semibold text-sm sm:text-base">Full-spectrum electrical & energy services</span>
                         </div>
                         <div className="flex items-center space-x-3 sm:space-x-4 transform transition-all duration-300 delay-200 hover:translate-x-2 hover:scale-105">
-                            <div className="w-2 h-2 bg-yellow-500 rounded-full flex-shrink-0 animate-pulse animation-delay-400"></div>
+                            <div className="w-2 h-2 bg-[#FEDD00] rounded-full flex-shrink-0 animate-pulse animation-delay-400"></div>
                             <span className="text-gray-800 font-semibold text-sm sm:text-base">Powered by innovation & guided by legacy</span>
                         </div>
                     </div>
 
-                    <button className="mt-6 sm:mt-8 bg-yellow-500 hover:bg-yellow-600 text-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold transition-all duration-300 text-sm sm:text-base transform hover:scale-105 hover:shadow-lg">
+                    <button className="mt-6 sm:mt-8 bg-[#FEDD00] hover:bg-[#FEE74F] text-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold transition-all duration-300 text-sm sm:text-base transform hover:scale-105 hover:shadow-lg">
                         Know More
                     </button>
                 </div>
@@ -192,7 +192,7 @@ const MainAboutSection = ({ companyImagePath = "https://images.unsplash.com/phot
                         />
                     </div>
                     {/* Decorative elements */}
-                    <div className="absolute -top-4 -left-4 sm:-top-6 sm:-left-6 w-16 h-16 sm:w-24 sm:h-24 bg-yellow-500 rounded-full opacity-20 animate-float"></div>
+                    <div className="absolute -top-4 -left-4 sm:-top-6 sm:-left-6 w-16 h-16 sm:w-24 sm:h-24 bg-[#FEDD00] rounded-full opacity-20 animate-float"></div>
                     <div className="absolute -bottom-4 -right-4 sm:-bottom-6 sm:-right-6 w-20 h-20 sm:w-32 sm:h-32 bg-gray-900 rounded-full opacity-10 animate-float animation-delay-1000"></div>
                 </div>
             </div>
@@ -258,7 +258,7 @@ const ServicesOverviewSection = () => {
             <div className="container mx-auto px-4 sm:px-6 md:px-8 max-w-7xl">
                 <div className="text-center mb-8 sm:mb-12 lg:mb-16">
                     <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3 sm:mb-4 transform transition-all duration-500 hover:scale-105">
-                        Our <span className="text-yellow-500 hover:text-yellow-600 transition-colors duration-300">Services</span>
+                        Our <span className="text-[#FEDD00] hover:text-[#FEE74F] transition-colors duration-300">Services</span>
                     </h2>
                     <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto px-4 transform transition-all duration-500 delay-200">
                         Expert Electrical Solutions For Every Need
@@ -277,7 +277,7 @@ const ServicesOverviewSection = () => {
                                 />
                             </div>
                             <div className="p-4 sm:p-6">
-                                <h3 className="text-lg sm:text-xl font-bold text-gray-900 mb-2 sm:mb-3 transition-colors duration-300 group-hover:text-yellow-600">{service.title}</h3>
+                                <h3 className="text-lg sm:text-xl font-bold text-gray-900 mb-2 sm:mb-3 transition-colors duration-300 group-hover:text-[#FEE74F]">{service.title}</h3>
                                 <p className="text-gray-600 text-sm sm:text-base transition-all duration-300 group-hover:text-gray-800">{service.description}</p>
                             </div>
                         </div>
@@ -318,7 +318,7 @@ const WhyChooseUsSection = () => {
             <div className="container mx-auto px-4 sm:px-6 md:px-8 max-w-7xl">
                 <div className="text-center mb-8 sm:mb-12 lg:mb-16">
                     <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3 sm:mb-4 transform transition-all duration-500 hover:scale-105">
-                        Why <span className="text-yellow-500 hover:text-yellow-600 transition-colors duration-300">Choose Us</span>
+                        Why <span className="text-[#FEDD00] hover:text-[#FEE74F] transition-colors duration-300">Choose Us</span>
                     </h2>
                     <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto px-4 transform transition-all duration-500 delay-200">
                         Trusted Electrical Services For Every Project
@@ -329,10 +329,10 @@ const WhyChooseUsSection = () => {
                     {features.map((feature, index) => (
                         <div key={index} className="text-center group transform transition-all duration-500 hover:scale-110 hover:-translate-y-3"
                             style={{ animationDelay: `${index * 0.1}s` }}>
-                            <div className="inline-flex items-center justify-center w-16 h-16 sm:w-20 sm:h-20 bg-yellow-500 text-white rounded-full mb-4 sm:mb-6 group-hover:bg-yellow-600 transition-all duration-500 group-hover:rotate-12 group-hover:shadow-lg">
+                            <div className="inline-flex items-center justify-center w-16 h-16 sm:w-20 sm:h-20 bg-[#FEDD00] text-white rounded-full mb-4 sm:mb-6 group-hover:bg-[#FEE74F] transition-all duration-500 group-hover:rotate-12 group-hover:shadow-lg">
                                 {feature.icon}
                             </div>
-                            <h3 className="text-lg sm:text-xl font-bold text-gray-900 mb-3 sm:mb-4 transition-colors duration-300 group-hover:text-yellow-600">{feature.title}</h3>
+                            <h3 className="text-lg sm:text-xl font-bold text-gray-900 mb-3 sm:mb-4 transition-colors duration-300 group-hover:text-[#FEE74F]">{feature.title}</h3>
                             <p className="text-gray-600 leading-relaxed text-sm sm:text-base px-2 transition-all duration-300 group-hover:text-gray-800">{feature.description}</p>
                         </div>
                     ))}
@@ -367,7 +367,7 @@ const OurProcessSection = () => {
             <div className="container mx-auto px-4 sm:px-6 md:px-8 max-w-7xl">
                 <div className="text-center mb-8 sm:mb-12 lg:mb-16">
                     <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4 transform transition-all duration-500 hover:scale-105">
-                        Our <span className="text-yellow-500 hover:text-yellow-600 transition-colors duration-300">Process</span>
+                        Our <span className="text-[#FEDD00] hover:text-[#FEE74F] transition-colors duration-300">Process</span>
                     </h2>
                     <p className="text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto px-4 transform transition-all duration-500 delay-200">
                         Our Efficient Steps For Quality Service
@@ -379,12 +379,12 @@ const OurProcessSection = () => {
                     <div className="hidden md:block">
                         <div className="flex items-start justify-between relative">
                             {/* Connecting Line - Full width behind all steps */}
-                            <div className="absolute top-10 sm:top-12 left-0 right-0 h-0.5 bg-yellow-500 z-0"></div>
+                            <div className="absolute top-10 sm:top-12 left-0 right-0 h-0.5 bg-[#FEDD00] z-0"></div>
 
                             {processes.map((process, index) => (
                                 <div key={index} className="relative z-10 flex-1 text-center px-4 transform transition-all duration-500 hover:scale-105"
                                     style={{ animationDelay: `${index * 0.2}s` }}>
-                                    <div className="inline-flex items-center justify-center w-20 h-20 sm:w-24 sm:h-24 bg-yellow-500 text-black rounded-full text-xl sm:text-2xl font-bold mb-4 sm:mb-6 transition-all duration-500 hover:rotate-12 hover:shadow-lg">
+                                    <div className="inline-flex items-center justify-center w-20 h-20 sm:w-24 sm:h-24 bg-[#FEDD00] text-black rounded-full text-xl sm:text-2xl font-bold mb-4 sm:mb-6 transition-all duration-500 hover:rotate-12 hover:shadow-lg">
                                         {process.step}
                                     </div>
                                     <h3 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4 transition-colors duration-300 hover:text-yellow-400">{process.title}</h3>
@@ -399,7 +399,7 @@ const OurProcessSection = () => {
                         {processes.map((process, index) => (
                             <div key={index} className="relative text-center transform transition-all duration-500 hover:scale-105"
                                 style={{ animationDelay: `${index * 0.2}s` }}>
-                                <div className="inline-flex items-center justify-center w-20 h-20 bg-yellow-500 text-black rounded-full text-xl font-bold mb-4 transition-all duration-500 hover:rotate-12 hover:shadow-lg">
+                                <div className="inline-flex items-center justify-center w-20 h-20 bg-[#FEDD00] text-black rounded-full text-xl font-bold mb-4 transition-all duration-500 hover:rotate-12 hover:shadow-lg">
                                     {process.step}
                                 </div>
                                 <h3 className="text-xl font-bold mb-3 transition-colors duration-300 hover:text-yellow-400">{process.title}</h3>
@@ -407,7 +407,7 @@ const OurProcessSection = () => {
 
                                 {/* Vertical connecting line for mobile */}
                                 {index < 2 && (
-                                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-4 w-0.5 h-4 bg-yellow-500"></div>
+                                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-4 w-0.5 h-4 bg-[#FEDD00]"></div>
                                 )}
                             </div>
                         ))}
@@ -424,7 +424,7 @@ const SuccessStorySection = ({ projectImagePath = "https://images.unsplash.com/p
         <div className="container mx-auto px-4 sm:px-6 md:px-8 max-w-7xl">
             <div className="text-center mb-8 sm:mb-12 lg:mb-16">
                 <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3 sm:mb-4 transform transition-all duration-500 hover:scale-105">
-                    Success <span className="text-yellow-500 hover:text-yellow-600 transition-colors duration-300">Story</span>
+                    Success <span className="text-[#FEDD00] hover:text-[#FEE74F] transition-colors duration-300">Story</span>
                 </h2>
                 <p className="text-lg sm:text-xl text-gray-600 px-4 transform transition-all duration-500 delay-200">
                     Successful Electrical Work Completed Efficiently
@@ -441,7 +441,7 @@ const SuccessStorySection = ({ projectImagePath = "https://images.unsplash.com/p
                         />
                     </div>
                     <div className="p-6 sm:p-8 lg:p-12 order-1 lg:order-2 transform transition-all duration-500 group-hover:translate-x-2">
-                        <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4 sm:mb-6 transition-colors duration-300 group-hover:text-yellow-600">
+                        <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4 sm:mb-6 transition-colors duration-300 group-hover:text-[#FEE74F]">
                             GreenTech Solar Installation
                         </h3>
                         <p className="text-gray-700 text-base sm:text-lg leading-relaxed mb-6 sm:mb-8 transition-all duration-300 group-hover:text-gray-900">
@@ -449,16 +449,16 @@ const SuccessStorySection = ({ projectImagePath = "https://images.unsplash.com/p
                         </p>
 
                         <div className="flex items-center space-x-3 sm:space-x-4 mb-4 sm:mb-6 transform transition-all duration-300 group-hover:translate-x-1">
-                            <div className="w-12 h-12 sm:w-16 sm:h-16 bg-yellow-500 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 group-hover:rotate-12">
+                            <div className="w-12 h-12 sm:w-16 sm:h-16 bg-[#FEDD00] rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 group-hover:rotate-12">
                                 <span className="text-base sm:text-xl font-bold text-white">RT</span>
                             </div>
                             <div>
-                                <h4 className="font-bold text-gray-900 text-sm sm:text-base transition-colors duration-300 group-hover:text-yellow-600">Rachel Thompson</h4>
+                                <h4 className="font-bold text-gray-900 text-sm sm:text-base transition-colors duration-300 group-hover:text-[#FEE74F]">Rachel Thompson</h4>
                                 <p className="text-gray-600 text-xs sm:text-sm">CEO, TeamTalk</p>
                             </div>
                         </div>
 
-                        <button className="text-yellow-500 hover:text-yellow-600 font-semibold transition-all duration-300 text-sm sm:text-base transform hover:translate-x-2">
+                        <button className="text-[#FEDD00] hover:text-[#FEE74F] font-semibold transition-all duration-300 text-sm sm:text-base transform hover:translate-x-2">
                             Read More →
                         </button>
                     </div>
@@ -470,7 +470,7 @@ const SuccessStorySection = ({ projectImagePath = "https://images.unsplash.com/p
 
 // CTA Section Component
 const CTASection = () => (
-    <div className="py-8 sm:py-12 md:py-16 lg:py-20 bg-yellow-500 relative overflow-hidden">
+    <div className="py-8 sm:py-12 md:py-16 lg:py-20 bg-[#FEDD00] relative overflow-hidden">
         <div className="container mx-auto px-4 sm:px-6 md:px-8 max-w-4xl text-center relative z-10">
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-4 sm:mb-6 transform transition-all duration-500 hover:scale-105">
                 Ready to Power Your Future?
@@ -482,7 +482,7 @@ const CTASection = () => (
                 <button className="bg-black text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold hover:bg-gray-800 transition-all duration-300 text-sm sm:text-base transform hover:scale-105 hover:shadow-lg">
                     Contact Us
                 </button>
-                <button className="border-2 border-black text-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold hover:bg-black hover:text-yellow-500 transition-all duration-300 text-sm sm:text-base transform hover:scale-105 hover:shadow-lg">
+                <button className="border-2 border-black text-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold hover:bg-black hover:text-[#FEDD00] transition-all duration-300 text-sm sm:text-base transform hover:scale-105 hover:shadow-lg">
                     Get Quote
                 </button>
             </div>
