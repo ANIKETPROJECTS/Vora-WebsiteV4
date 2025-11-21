@@ -252,7 +252,14 @@ const ContactContent = () => {
                                         <PhoneIcon className="w-8 h-8 text-gray-900" />
                                     </div>
                                     <h3 className="text-xl font-medium mb-3">Call Us</h3>
-                                    <p className="text-gray-600 mb-4">Available 24/7 for emergencies</p>
+                                    <div className="text-sm text-gray-600 mb-4">
+                                        <p className="font-medium">Monday - Friday</p>
+                                        <p>9:00 AM - 6:00 PM</p>
+                                        <p className="font-medium mt-2">Saturday</p>
+                                        <p>9:00 AM - 4:00 PM</p>
+                                        <p className="font-medium mt-2">Sunday</p>
+                                        <p>Emergency Services Only</p>
+                                    </div>
                                 </div>
                                 <a href="tel:+919820974399" className="text-lg font-medium hover:text-yellow-500 transition-colors duration-300">
                                     +91 98209 74399
