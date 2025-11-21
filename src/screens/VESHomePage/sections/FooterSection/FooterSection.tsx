@@ -10,7 +10,6 @@ import { Link } from "react-router-dom";
 
 export const FooterSection = (): JSX.Element => {
   const quickLinks = [
-    { title: "About Us", href: "/about" },
     { title: "Services", href: "/services" },
     { title: "Contact", href: "/contact" },
   ];
